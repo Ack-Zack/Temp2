@@ -1,0 +1,16 @@
+poetry --version
+pipx --version
+
+pip install pipx
+pipx install poetry
+
+poetry init -n
+poetry add module names
+poetry add --group dev pytest
+poetry lock
+poetry install --no-root
+poetry remove module name
+poetry update module name
+
+
+poetry run python main.py
